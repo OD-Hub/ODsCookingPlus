@@ -1,0 +1,10 @@
+{
+  "Name": "OD's Cooking Plus",
+  "Author": "OD Mods",
+  "Version": "1.0.0",
+  "Description": "Adds an immersive cooking minigame system to every recipe in the game. Better scores yield more health/energy restoration, and perfect scores grant bonus Max Energy!",
+  "UniqueID": "ODMods.CookingPlus",
+  "EntryDll": "ODsCookingPlus.dll",
+  "MinimumApiVersion": "4.0.0",
+  "UpdateKeys": ["Nexus:46711"]
+}

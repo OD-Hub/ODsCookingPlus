@@ -1,0 +1,8 @@
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.csproj.AssemblyReference.cache
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.GeneratedMSBuildEditorConfig.editorconfig
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.AssemblyInfoInputs.cache
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.AssemblyInfo.cs
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.csproj.CoreCompileInputs.cache
+/home/otis/Downloads/ODsCookingPlusSource/bin/Debug/net6.0/ODsCookingPlus.deps.json
+/home/otis/Downloads/ODsCookingPlusSource/bin/Debug/net6.0/ODsCookingPlus.dll
+/home/otis/Downloads/ODsCookingPlusSource/obj/Debug/net6.0/ODsCookingPlus.dll
